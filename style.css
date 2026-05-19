@@ -1,0 +1,12 @@
+body {
+  font-family: serif;
+  margin: 20px;
+}
+
+.form-input {
+  margin-bottom: 12px;
+}
+
+#output {
+  margin-top: 16px;
+}

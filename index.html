@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Random Number Generator List Input</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+  <a href="https://arsidee.github.io/Portfolio-Frontend-App/">Home</a>
+
+  <main>
+    <h1>Random Number Generator List Input</h1>
+
+    <p>Generates the specified quantity of random numbers, between the provided min and max values (inclusive)</p>
+
+    <div class="form-input">
+      <label for="min-input">Min:</label>
+      <input id="min-input" type="number">
+    </div>
+
+    <div class="form-input">
+      <label for="max-input">Max:</label>
+      <input id="max-input" type="number">
+    </div>
+
+    <div class="form-input">
+      <label for="quantity-input">Quantity:</label>
+      <input id="quantity-input" type="number" min="1">
+    </div>
+
+    <button id="generate-btn">Generate</button>
+    <button id="clear-btn">Clear</button>
+
+    <ol id="output"></ol>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
